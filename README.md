@@ -1,104 +1,59 @@
 <div align="center">
+  <img src="./assets/dev-workspace.png" width="100%" alt="Cinematic developer workspace with code, AI network visualization, and amber and blue lighting" />
+</div>
 
-<img src="./assets/dev-workspace.png" width="100%" alt="Developer Workspace Banner"/>
+<div align="center">
 
-<br/>
-
-# Divyansh Sharma
-
-### Full-Stack Developer · AI/ML Enthusiast · Problem Solver
-
-[![GitHub](https://img.shields.io/badge/GitHub-div2006--creator-181717?style=flat-square&logo=github)](https://github.com/div2006-creator)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Profile Views](https://komarev.com/ghpvc/?username=div2006-creator&style=flat-square&color=blue)](https://github.com/div2006-creator)
+### DIVYANSH SHARMA
+**Full-stack developer · AI/ML · Computer vision**
 
 </div>
 
 ---
 
-### `./about.sh`
+### `01 / whoami`
 
 ```bash
-#!/bin/bash
+$ whoami
+divyansh-sharma
 
-NAME="Divyansh Sharma"
-ROLE="Full-Stack Developer"
-EDUCATION="B.Tech CSE @ Galgotias University"
-
-INTERESTS=("Software Development" "AI/ML" "Problem Solving")
-
-CURRENTLY_WORKING_ON="Building intelligent applications"
-CURRENTLY_LEARNING="Advanced DSA & System Design"
-
-echo "Turning ideas into working software."
+$ cat profile.txt
+Full-stack developer exploring applied AI and computer vision.
+B.Tech CSE @ Galgotias University
 ```
 
----
-
-### `./tech-stack.sh`
+### `02 / toolkit.js`
 
 ```javascript
 const techStack = {
-    languages: ["Java", "Python", "JavaScript", "TypeScript", "C"],
-
-    frontend: ["React", "Next.js", "HTML5", "CSS3", "Tailwind"],
-
-    backend: ["Node.js", "Express.js", "FastAPI"],
-
-    databases: ["MongoDB", "PostgreSQL", "MySQL"],
-
-    ai_ml: ["RAG", "Machine Learning", "YOLO", "Computer Vision"],
-
-    tools: ["Git", "GitHub", "Docker", "Postman", "VS Code"],
-
-    fundamentals: ["DSA", "OOP", "DBMS", "Problem Solving"]
+  languages: ["Java", "Python", "JavaScript", "TypeScript", "C"],
+  frontend: ["React", "Next.js", "Tailwind CSS"],
+  backend: ["Node.js", "Express", "FastAPI"],
+  databases: ["MongoDB", "PostgreSQL", "MySQL"],
+  aiAndVision: ["RAG", "YOLO", "Computer Vision"],
+  tools: ["Git", "GitHub", "Docker"]
 };
 ```
 
----
+### `03 / ls ./projects`
 
-### `./projects.sh --list`
+| MODE | PROJECT | DESCRIPTION | STACK |
+|:--|:--|:--|:--|
+| `drwxr-xr-x` | [CNI](https://github.com/div2006-creator/CNI) | Investigation-support platform for analyzing synthetic intelligence data, entities, and relationships. | React · TypeScript · FastAPI |
+| `drwxr-xr-x` | [CoursePilot AI](https://github.com/div2006-creator/CoursePilotAI) | AI-powered learning platform. | Python · RAG · Web |
+| `drwxr-xr-x` | [Fabbit](https://github.com/div2006-creator/Fabbit-) | Commerce application. | Next.js · Prisma · SQLite |
+| `drwxr-xr-x` | [VIBE](https://github.com/div2006-creator/MY-VIBE) | Music-and-memory journaling platform for pairing soundtracks with personal moments. | React · TypeScript · Node.js |
+| `drwxr-xr-x` | [Grocery 6D Pose Estimation](https://github.com/div2006-creator/Virtual_Warrior-Duality_Hackathon) | 6D object-pose estimation with a Spring Boot API and YOLOv8 inference service. | Java · Python · FastAPI · YOLOv8 |
 
-| Permissions | Project | Description | Stack | Repository |
-|:---:|---|---|---|:---:|
-| `drwx------` | **CNI** | AI-powered criminal network analysis system | React, TypeScript, FastAPI | [↗](https://github.com/div2006-creator/CNI) |
-| `drwx------` | **CoursePilot AI** | Personalized AI-powered learning platform | Python, RAG, Web Technologies | [↗](https://github.com/div2006-creator/CoursePilotAI) |
-| `drwx------` | **Fabbit** | Full-stack e-commerce platform | Node.js, MongoDB, JavaScript | [↗](https://github.com/div2006-creator/Fabbit-Website) |
-| `drwx------` | **VIBE** | Online music streaming application | React, TypeScript | [↗](https://github.com/div2006-creator/MY-VIBE) |
-| `drwx------` | **Grocery 6D Pose Estimation** | Computer vision and object pose estimation | Python, YOLOv8 | [↗](https://github.com/div2006-creator/Virtual_Warrior-Duality_Hackathon) |
-
----
-
-### `./achievements.sh`
-
-```bash
-[2026] Smart India Hackathon
-       └── Top 100 Teams
-
-[2026] Hackathons & Project Development
-       └── Building real-world software solutions
-```
-
----
-
-### `./github-stats.sh`
+### `04 / github --stats`
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=div2006-creator&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=div2006-creator&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9"/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=div2006-creator&theme=transparent&hide_border=true&ring=58A6FF&fire=FF9D00&currStreakLabel=58A6FF"/>
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=div2006-creator&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=F6B44B&amp;text_color=C9D1D9&amp;icon_color=58C7FA" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=div2006-creator&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=F6B44B&amp;text_color=C9D1D9" alt="Most used languages" />
+  <br />
+  <img width="75%" src="https://streak-stats.demolab.com?user=div2006-creator&amp;theme=transparent&amp;hide_border=true&amp;background=00000000&amp;ring=F6B44B&amp;fire=58C7FA&amp;currStreakLabel=F6B44B&amp;sideLabels=C9D1D9" alt="GitHub contribution streak" />
 </div>
 
----
+### `05 / connect`
 
-<div align="center">
-
-### `echo "Let's build something extraordinary."`
-
-**Open to collaborations · Hackathons · Internships**
-
-</div>
+[GitHub](https://github.com/div2006-creator) · [Repositories](https://github.com/div2006-creator?tab=repositories)
