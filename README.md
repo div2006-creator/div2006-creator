@@ -1,170 +1,104 @@
-<h1 align="center">Hey, I'm Divyansh Sharma 👋</h1>
+<div align="center">
 
-<h3 align="center">Full-Stack Developer | AI/ML Enthusiast | Problem Solver</h3>
+<img src="./assets/dev-workspace.png" width="100%" alt="Developer Workspace Banner"/>
 
-<p align="center">
-  <a href="https://github.com/div2006-creator">
-    <img src="https://img.shields.io/badge/GitHub-div2006--creator-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Building%20Projects-success?style=for-the-badge" />
-</p>
+<br/>
+
+# Divyansh Sharma
+
+### Full-Stack Developer · AI/ML Enthusiast · Problem Solver
+
+[![GitHub](https://img.shields.io/badge/GitHub-div2006--creator-181717?style=flat-square&logo=github)](https://github.com/div2006-creator)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![Profile Views](https://komarev.com/ghpvc/?username=div2006-creator&style=flat-square&color=blue)](https://github.com/div2006-creator)
+
+</div>
 
 ---
 
-### `root@divyansh:~$ whoami`
-
-I'm a Computer Science & Engineering undergraduate passionate about building practical software solutions.
-
-I enjoy developing full-stack applications, exploring AI-powered technologies, solving DSA problems, and turning ideas into real-world products.
+### `./about.sh`
 
 ```bash
-$ cat about-me.txt
+#!/bin/bash
 
-Name        : Divyansh Sharma
-Education   : B.Tech Computer Science & Engineering
-University  : Galgotias University
-Interests   : Full-Stack Development, AI/ML, DSA
-Currently   : Building projects & improving problem-solving
-Achievement : Smart India Hackathon 2026 - Top 100 Teams
-Open To     : Internships, Hackathons & Collaboration
+NAME="Divyansh Sharma"
+ROLE="Full-Stack Developer"
+EDUCATION="B.Tech CSE @ Galgotias University"
+
+INTERESTS=("Software Development" "AI/ML" "Problem Solving")
+
+CURRENTLY_WORKING_ON="Building intelligent applications"
+CURRENTLY_LEARNING="Advanced DSA & System Design"
+
+echo "Turning ideas into working software."
 ```
 
 ---
 
-### `root@divyansh:~/skills$ cat tech-stack.json`
+### `./tech-stack.sh`
 
 ```javascript
-const technologies = {
-    languages: [
-        "Java",
-        "Python",
-        "JavaScript",
-        "TypeScript",
-        "C"
-    ],
+const techStack = {
+    languages: ["Java", "Python", "JavaScript", "TypeScript", "C"],
 
-    frontend: [
-        "HTML5",
-        "CSS3",
-        "React.js",
-        "Next.js",
-        "Tailwind CSS"
-    ],
+    frontend: ["React", "Next.js", "HTML5", "CSS3", "Tailwind"],
 
-    backend: [
-        "Node.js",
-        "Express.js",
-        "FastAPI",
-        "REST APIs"
-    ],
+    backend: ["Node.js", "Express.js", "FastAPI"],
 
-    databases: [
-        "MongoDB",
-        "PostgreSQL",
-        "MySQL"
-    ],
+    databases: ["MongoDB", "PostgreSQL", "MySQL"],
 
-    ai_ml: [
-        "RAG",
-        "Computer Vision",
-        "YOLO",
-        "Machine Learning"
-    ],
+    ai_ml: ["RAG", "Machine Learning", "YOLO", "Computer Vision"],
 
-    libraries: [
-        "Prisma",
-        "Recharts",
-        "Cytoscape.js"
-    ],
+    tools: ["Git", "GitHub", "Docker", "Postman", "VS Code"],
 
-    tools: [
-        "Git",
-        "GitHub",
-        "VS Code",
-        "Docker",
-        "Postman"
-    ],
-
-    core_cs: [
-        "Data Structures & Algorithms",
-        "Object Oriented Programming",
-        "DBMS",
-        "Operating Systems"
-    ]
+    fundamentals: ["DSA", "OOP", "DBMS", "Problem Solving"]
 };
 ```
 
 ---
 
-### `root@divyansh:~/projects# ls -la`
+### `./projects.sh --list`
 
-| Access | Project | Description | Tech Stack | Uplink |
+| Permissions | Project | Description | Stack | Repository |
 |:---:|---|---|---|:---:|
-| 📂 | **CNI** | AI-powered criminal network analysis and relationship visualization system. | React, TypeScript, FastAPI, Python, Cytoscape.js | [Repo](https://github.com/div2006-creator/CNI) |
-| 📂 | **CoursePilot AI** | Personalized AI learning platform for identifying knowledge gaps and creating adaptive learning roadmaps. | AI, Python, RAG, Web Technologies | [Repo](https://github.com/div2006-creator/CoursePilotAI) |
-| 📂 | **Fabbit** | Full-stack business management and e-commerce platform with payment integration and role-based access. | Node.js, JavaScript, MongoDB, Razorpay | [Repo](https://github.com/div2006-creator/Fabbit-) |
-| 📂 | **PaathShalla 2.0** | Learning management platform featuring courses, live classes, assignments and attendance management. | Next.js, React, PostgreSQL, Prisma, LiveKit | [Profile](https://github.com/div2006-creator) |
-| 📂 | **VIBE** | Music streaming web application focused on an immersive listening experience. | React, TypeScript, Web Technologies | [Repo](https://github.com/div2006-creator/MY-VIBE) |
-| 📂 | **Grocery 6D Pose Estimation** | Computer vision project for estimating grocery object poses using synthetic training data. | Python, YOLOv8, Computer Vision | [Repo](https://github.com/div2006-creator/Virtual_Warrior-Duality_Hackathon) |
-| 📂 | **Chaos Racing** | 3D arcade racing game with immersive environments and vehicle physics. | Unreal Engine, 3D Development | [Profile](https://github.com/div2006-creator) |
+| `drwx------` | **CNI** | AI-powered criminal network analysis system | React, TypeScript, FastAPI | [↗](https://github.com/div2006-creator/CNI) |
+| `drwx------` | **CoursePilot AI** | Personalized AI-powered learning platform | Python, RAG, Web Technologies | [↗](https://github.com/div2006-creator/CoursePilotAI) |
+| `drwx------` | **Fabbit** | Full-stack e-commerce platform | Node.js, MongoDB, JavaScript | [↗](https://github.com/div2006-creator/Fabbit-Website) |
+| `drwx------` | **VIBE** | Online music streaming application | React, TypeScript | [↗](https://github.com/div2006-creator/MY-VIBE) |
+| `drwx------` | **Grocery 6D Pose Estimation** | Computer vision and object pose estimation | Python, YOLOv8 | [↗](https://github.com/div2006-creator/Virtual_Warrior-Duality_Hackathon) |
 
 ---
 
-### `root@divyansh:~/achievements# cat achievements.log`
+### `./achievements.sh`
 
-```text
+```bash
 [2026] Smart India Hackathon
-      ├── Team: Virtual Warriors
-      ├── Problem Statement: PS 26189
-      ├── Project: AI-Powered Criminal Network Analysis
-      └── Achievement: Selected among Top 100 teams
+       └── Top 100 Teams
 
-[2026] Duality AI Hackathon
-      ├── Project: Grocery Item 6D Pose Estimation
-      └── Track: Computer Vision / Pose Estimation
+[2026] Hackathons & Project Development
+       └── Building real-world software solutions
 ```
 
 ---
 
-### `root@divyansh:~/learning# ./current-focus.sh`
+### `./github-stats.sh`
 
-```text
-[+] Java & Data Structures and Algorithms
-[+] Advanced Problem Solving
-[+] Full-Stack Application Development
-[+] Artificial Intelligence & Machine Learning
-[+] Building Production-Ready Applications
-```
+<div align="center">
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=div2006-creator&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF"/>
 
-### `root@divyansh:~/github# ./stats.sh`
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=div2006-creator&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9"/>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=div2006-creator&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=div2006-creator&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+<img width="75%" src="https://streak-stats.demolab.com?user=div2006-creator&theme=transparent&hide_border=true&ring=58A6FF&fire=FF9D00&currStreakLabel=58A6FF"/>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=div2006-creator&theme=github-dark-blue&hide_border=true" />
-</p>
+</div>
 
 ---
 
-### `root@divyansh:~$ ./connect.sh`
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/div2006-creator">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+### `echo "Let's build something extraordinary."`
 
-<p align="center">
-  <i>"Great software isn't just written. It's engineered to solve problems."</i>
-</p>
+**Open to collaborations · Hackathons · Internships**
 
-<h3 align="center">Thanks for visiting my profile! ⭐</h3>
+</div>
